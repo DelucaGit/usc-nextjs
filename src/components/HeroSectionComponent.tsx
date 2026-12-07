@@ -30,7 +30,7 @@ const HeroSection: React.FC = () => (
           <Image
             className='w-full max-w-xs md:max-w-sm lg:max-w-md xl:max-w-xl rounded-lg'
             src={usc_text_logo}
-            alt='Zenith kamsport logo'
+            alt='Zenith Kampsport logo'
           />
         </div>
       </div>

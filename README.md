@@ -50,13 +50,13 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 1. Clone the repository:
 
 ```bash
-   git clone https://github.com/yourusername/usc-nextjs.git
+   git clone https://github.com/esam95/usc-nextjs.git "Zenith Kampsport"
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-   cd usc-nextjs
+   cd "Zenith Kampsport"
 ```
 
 3. Install dependencies:
