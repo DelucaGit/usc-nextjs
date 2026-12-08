@@ -213,7 +213,7 @@ export default function Home() {
             </h3>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
               Våra barngrupper i brottning är så populära att de är fulla den här terminen. Skriv upp ditt barn
-              på väntelistan, så hör vi av oss när en plats blir ledig.
+              på väntelistan för att ha möjlighet till en plats nästa termin.
             </p>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
               Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
