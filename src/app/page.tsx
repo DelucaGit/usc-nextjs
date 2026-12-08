@@ -5,6 +5,7 @@ import { ArrowRightIcon } from 'lucide-react';
 import { Button } from '@/components/shadcn/button';
 import { CarouselComponent } from '@/components/CarouselComponent';
 import Link from 'next/link';
+import { SnapWidget } from '@snapwidget/react';
 import logo from '/public/img/round_logo_dark_cropped.webp';
 import boxingImg from '/public/img/boxing_img.webp';
 import bjjImg from '/public/img/bjj_training.webp';
@@ -222,6 +223,22 @@ export default function Home() {
           </Link>
         </div>
         <CarouselComponent images={classesImages} />
+      </section>
+
+      {/* INSTAGRAM */}
+      <section className='w-full max-w-full bg-[#0d1420] px-4 py-11 flex flex-col items-center gap-8 md:px-20'>
+        <div className='flex flex-col items-center gap-3 text-center'>
+          <h2 className='text-white font-semibold text-center lg:text-4xl'>Följ oss på Instagram</h2>
+          <p className='text-base leading-relaxed text-white max-w-[800px] lg:text-lg'>
+            Se vad som händer på mattan just nu
+          </p>
+        </div>
+        <div className='w-full max-w-4xl'>
+          <SnapWidget
+            widgetId='7603a210-466f-43e1-bd1f-972bf469ccd2'
+            style={{ aspectRatio: '960/601', paddingBottom: '22px' }}
+          />
+        </div>
       </section>
 
       {/* PROVTRÄNA */}
