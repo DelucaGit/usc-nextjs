@@ -134,7 +134,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className='flex flex-col items-center w-full min-w-0 max-w-full md:items-start md:pl-12 lg:pl-[5.5rem] xl:pl-32 2xl:pl-72'>
+        <div className='flex flex-col items-center w-full min-w-0 max-w-full'>
           <Link href='/om-oss'>
             <Button
               size={'lg'}
