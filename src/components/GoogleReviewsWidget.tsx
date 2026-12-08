@@ -11,7 +11,10 @@ import {
 } from '@/components/shadcn/carousel';
 import { Button } from '@/components/shadcn/button';
 
-const GOOGLE_PLACE_URL = 'https://www.google.com/maps/place/?q=place_id:ChIJqa_Kn5SfX0YRjTfHS0vP_Ig';
+// Googles officiella Maps URLs-format. Det öppnar rätt plats både i Google Maps-appen och i webbläsaren.
+// Det gamla formatet "?q=place_id:..." fungerade bara i webbläsaren, och appen hittade ingenting.
+const GOOGLE_PLACE_URL =
+  'https://www.google.com/maps/search/?api=1&query=Zenith%20Kampsport&query_place_id=ChIJqa_Kn5SfX0YRjTfHS0vP_Ig';
 
 type Review = {
   id: number;
