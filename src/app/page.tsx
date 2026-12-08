@@ -105,7 +105,7 @@ export default function Home() {
             href='#vantelista'
             className='mx-4 inline-flex items-center rounded-full bg-black/50 px-4 py-2 text-center text-sm text-secondary-foreground backdrop-blur-sm transition-colors hover:bg-black/70 hover:text-primary md:text-base'
           >
-            Barnbrottningen är populär – säkra en plats till nästa termin
+            Barnbrottningen är populär – skriv upp ditt barn på väntelistan
             <ArrowRightIcon className='ml-2 h-4 w-4 shrink-0' />
           </Link>
         </div>
@@ -209,11 +209,11 @@ export default function Home() {
             className='my-4 w-full max-w-2xl scroll-mt-28 rounded-lg border border-gray-700/50 bg-card px-6 py-5 text-center shadow-lg shadow-black/25'
           >
             <h3 className='text-lg font-semibold text-white md:text-xl'>
-              Barnbrottning: säkra en plats till nästa termin
+              Väntelista för barnbrottning
             </h3>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
               Våra barngrupper i brottning är så populära att de är fulla den här terminen. Skriv upp ditt barn
-              på väntelistan, så får ni en garanterad plats när nästa termin börjar.
+              på väntelistan, så hör vi av oss när en plats blir ledig.
             </p>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
               Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
