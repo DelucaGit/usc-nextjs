@@ -101,29 +101,13 @@ export default function Home() {
           </div>
 
           {/* VÄNTELISTA BARNBROTTNING */}
-          <div className='mx-4 max-w-xl rounded-md bg-black/60 px-6 py-5 text-center backdrop-blur-sm'>
-            <h2 className='text-secondary-foreground text-xl font-semibold md:text-2xl'>
-              Väntelista för barnbrottning
-            </h2>
-            <p className='text-secondary-foreground text-sm leading-relaxed md:text-base'>
-              Alla våra barngrupper i brottning är just nu fulla. Skriv upp ditt barn på väntelistan så får
-              ni en garanterad plats i början av nästa termin.
-            </p>
-            <Button
-              asChild
-              size='lg'
-              className='mt-4 rounded-[2px] text-primary-foreground hover:text-primary hover:bg-slate-200 xl:text-base'
-            >
-              <a
-                href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
-                Skriv upp dig på väntelistan
-                <ArrowRightIcon className='ml-2 h-4 w-4' />
-              </a>
-            </Button>
-          </div>
+          <Link
+            href='#vantelista'
+            className='mx-4 inline-flex items-center rounded-full bg-black/50 px-4 py-2 text-center text-sm text-secondary-foreground backdrop-blur-sm transition-colors hover:bg-black/70 hover:text-primary md:text-base'
+          >
+            Barnbrottningen är populär – säkra en plats till nästa termin
+            <ArrowRightIcon className='ml-2 h-4 w-4 shrink-0' />
+          </Link>
         </div>
       </div>
 
@@ -218,6 +202,39 @@ export default function Home() {
           <p className='text-sm font-semibold leading-relaxed max-w-[800px] w-full text-center text-white lg:text-base'>
             Kom och hitta den perfekta träningsformen som passar just dig!
           </p>
+
+          {/* VÄNTELISTA BARNBROTTNING */}
+          <div
+            id='vantelista'
+            className='my-4 w-full max-w-2xl scroll-mt-28 rounded-lg border border-gray-700/50 bg-card px-6 py-5 text-center shadow-lg shadow-black/25'
+          >
+            <h3 className='text-lg font-semibold text-white md:text-xl'>
+              Barnbrottning: säkra en plats till nästa termin
+            </h3>
+            <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
+              Våra barngrupper i brottning är så populära att de är fulla den här terminen. Skriv upp ditt barn
+              på väntelistan, så får ni en garanterad plats när nästa termin börjar.
+            </p>
+            <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
+              Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
+              plats, så kom och provträna redan nu.
+            </p>
+            <Button
+              asChild
+              size='lg'
+              className='mt-4 text-primary-foreground hover:text-primary hover:bg-slate-200'
+            >
+              <a
+                href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                Skriv upp ditt barn på väntelistan
+                <ArrowRightIcon className='ml-2 h-4 w-4' />
+              </a>
+            </Button>
+          </div>
+
           <Link href='/schema'>
             <Button size={'lg'} className='text-primary-foreground hover:text-primary hover:bg-slate-200'>
               Schema
