@@ -3,6 +3,7 @@ import background from '/public/img/brottningstraning.webp';
 import Image from 'next/image';
 import { ArrowRightIcon } from 'lucide-react';
 import { Button } from '@/components/shadcn/button';
+import GoogleReviewsWidget from '@/components/GoogleReviewsWidget';
 import { CarouselComponent } from '@/components/CarouselComponent';
 import Link from 'next/link';
 import logo from '/public/img/round_logo_dark_cropped.webp';
@@ -194,6 +195,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* RECENSIONER */}
+      <GoogleReviewsWidget />
 
       {/* VÅRA KLASSER */}
       <section className='relative w-full max-w-full px-4 py-11 flex flex-col justify-center items-center gap-12 md:px-20'>
