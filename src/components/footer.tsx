@@ -11,7 +11,6 @@ import { SiLinkedin as LinkedInIcon } from '@icons-pack/react-simple-icons';
 import { SiInstagram as InstagramIcon } from '@icons-pack/react-simple-icons';
 import swishLogo from '../../public/img/swish_logo.webp';
 import { SquareArrowOutUpRight } from 'lucide-react';
-import GoogleReviewsWidget from './GoogleReviewsWidget';
 
 export function Footer() {
   const d = new Date();
@@ -124,7 +123,6 @@ export function Footer() {
               <br />
               802543-8030
             </p> */}
-            <GoogleReviewsWidget/>
           </section>
         </div>
 
