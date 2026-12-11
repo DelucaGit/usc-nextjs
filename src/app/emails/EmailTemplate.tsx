@@ -21,7 +21,6 @@ type EmailProps = {
   postalCode: string;
   personnumber: string;
   telephone: string;
-  gender: string;
   sport: string;
   diseases: string;
   trainingFrequency: string;
@@ -38,7 +37,6 @@ export default function EmailTemplate({
   postalCode,
   personnumber,
   telephone,
-  gender,
   sport,
   diseases,
   trainingFrequency,
@@ -84,8 +82,6 @@ export default function EmailTemplate({
                 <Text style={infoValueStyle}>{personnumber}</Text>
                 <Text style={infoLabelStyle}>Telefon:</Text>
                 <Text style={infoValueStyle}>{telephone}</Text>
-                <Text style={infoLabelStyle}>Kön:</Text>
-                <Text style={infoValueStyle}>{gender}</Text>
                 <Text style={infoLabelStyle}>Sporter:</Text>
                 <Text style={infoValueStyle}>{sport}</Text>
                 <Text style={infoLabelStyle}>Sjukdomar:</Text>
