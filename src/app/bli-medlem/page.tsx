@@ -23,7 +23,6 @@ import DiseaseField from './formFields/DiseaseField';
 import EmailAdressField from './formFields/EmailAdressField';
 import HasDiscountCode from './formFields/HasDiscountCode';
 import DiscountCodeField from './formFields/DiscountCodeField';
-import GenderField from './formFields/GenderField';
 import GuardianNameField from './formFields/GuardianNameField';
 import GuardianTelephoneField from './formFields/GuardianTelephone';
 import HasDiseaseCheckbox from './formFields/HasDiseaseCheckbox';
@@ -35,7 +34,6 @@ import TelephoneField from './formFields/TelephoneField';
 import TrainingFrequencyField from './formFields/TrainingFrequencyField';
 import { formSchema } from './schema/formSchema';
 import ConditionsField from './formFields/ConditionsField';
-import { listOfSports } from '@/constants/sports';
 
 export type FormFieldProps = {
   form: UseFormReturn<z.infer<typeof formSchema>>;
@@ -47,9 +45,6 @@ function BecomeMember() {
   const [needsGuardian, setNeedsGuardian] = useState(false);
   const [hasDiscountCode, setHasDiscountCode] = useState(false);
   const { toast } = useToast();
-  const listOfSportsMen = ['Boxning', 'Olympisk brottning', 'BJJ', 'Fys & Kondition träningar'];
-
-  const listOfSportsWomen = ['Boxning'];
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -60,8 +55,6 @@ function BecomeMember() {
       postalCode: '',
       personnumber: '',
       telephone: '',
-      gender: 'man',
-      sport: 'Boxning',
       diseases: '',
       trainingFrequency: '1-2',
       comments: '',
@@ -199,15 +192,8 @@ function BecomeMember() {
                 {/* Postal code field */}
                 <PostalCodeField form={form} />
 
-                {/* Gender field */}
-                <GenderField form={form} needsGuardian={needsGuardian} />
-
                 {/* Sports field */}
-                <SportsField
-                  form={form}
-                  sports={form.watch('gender') === 'man' ? listOfSports.men : listOfSports.women}
-                  needsGuardian={needsGuardian}
-                />
+                <SportsField form={form} />
 
                 {/* Training Frequency */}
                 <TrainingFrequencyField form={form} />

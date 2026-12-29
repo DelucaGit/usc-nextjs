@@ -1,4 +1,5 @@
 import * as z from 'zod';
+import { sportValues } from '@/constants/sports';
 
 export const formSchema = z
   .object({
@@ -25,17 +26,9 @@ export const formSchema = z
       .refine((value) => !isNaN(Number(value)), {
         message: 'Telefonnummer kan endast innehålla siffror',
       }),
-    gender: z.enum(['man', 'woman', '']).optional(),
-    sport: z.enum([
-      'Brottning (18+ år)', 
-      'Brottning ungdom (6-14 år)',
-      'Brottarlekis (3-6 år)',
-      'Boxning', 
-      'BJJ', 
-      'Fys & konditionsträningar',
-      'Grappling (6-12 år)',
-      'Anpassad brottning (7-12 år)'
-    ]),
+    sport: z.enum(sportValues, {
+      errorMap: () => ({ message: 'Välj en träningsgrupp' }),
+    }),
     diseases: z.string().optional(),
     trainingFrequency: z.enum(['1-2', '3-4', '']).optional(),
     comments: z.string().optional(),
