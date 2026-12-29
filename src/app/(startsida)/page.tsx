@@ -6,6 +6,7 @@ import { Button } from '@/components/shadcn/button';
 import GoogleReviewsWidget from '@/components/GoogleReviewsWidget';
 import { CarouselComponent } from '@/components/CarouselComponent';
 import Link from 'next/link';
+import { WAITLIST_FORM_URL } from '@/constants/links';
 import { SnapWidget } from '@snapwidget/react';
 import logo from '/public/img/round_logo_dark_cropped.webp';
 import boxingImg from '/public/img/boxing_img.webp';
@@ -218,7 +219,7 @@ export default function Home() {
             </p>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
               Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
-              plats, så kom och provträna redan nu.
+              plats. Vuxna provtränar gratis två gånger, utan anmälan.
             </p>
             <Button
               asChild
@@ -226,7 +227,7 @@ export default function Home() {
               className='mt-4 text-primary-foreground hover:text-primary hover:bg-slate-200'
             >
               <a
-                href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
+                href={WAITLIST_FORM_URL}
                 target='_blank'
                 rel='noopener noreferrer'
               >
@@ -278,17 +279,17 @@ export default function Home() {
               <div>
                 <h1 className='text-secondary-foreground font-semibold mb-4'>Vill du provträna?</h1>
                 <h4 className='text-center font-semibold leading-relaxed w-full '>
-                  Att börja på en ny klubb kan vara ett stort steg för många <br /> Därför är du alltid
-                  välkommen att provträna
+                  Att börja på en ny klubb kan vara ett stort steg för många. <br /> Därför får vuxna provträna
+                  gratis två gånger. Det är drop-in, så kom bara förbi!
                 </h4>
               </div>
               <div>
-                <Link href='/kontakt'>
+                <Link href='/provtrana'>
                   <Button
                     size={'lg'}
                     className='text-primary-foreground hover:text-primary hover:bg-slate-200'
                   >
-                    Kontakta oss
+                    Så provtränar du
                     <ArrowRightIcon className='ml-2 h-4 w-4' />
                   </Button>
                 </Link>

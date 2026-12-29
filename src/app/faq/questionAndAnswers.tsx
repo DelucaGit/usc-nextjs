@@ -3,7 +3,8 @@ import React from 'react';
 export const questionsAndAnswers = [
   {
     question: 'Får jag provträna?',
-    answer: 'Absolut, ifall det finns plats får du alltid testa två gånger - helt gratis!',
+    answer:
+      'Absolut! Vuxna får testa två gånger, helt gratis. Det är drop-in, så du behöver inte anmäla dig. Barn behöver skrivas upp på väntelistan, som du hittar på startsidan.',
   },
   {
     question: 'Vad ska jag ha med mig till träningen?',

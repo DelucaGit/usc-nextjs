@@ -102,6 +102,16 @@ test('startsidan berättar om de gratis provträningarna', async () => {
   assert.deepEqual(page.canonical, [`${SITE_URL}/`]);
 });
 
+test('startsidan och provträningssidan leder rätt', async () => {
+  const [start, trial] = await Promise.all(
+    ['/', '/provtrana'].map(async (path) => (await fetch(`${baseUrl}${path}`)).text())
+  );
+  assert.match(start, /href="\/provtrana"/);
+  assert.match(trial, /href="\/schema"/);
+  assert.match(trial, /href="https:\/\/docs\.google\.com\/forms\//);
+  assert.doesNotMatch(trial, /<form/, 'provträning är drop-in och ska inte ha något formulär');
+});
+
 test('varje sida har egen text, egen adress och en förhandsvisning', async () => {
   const urls = await sitemapUrls();
   const pages = await Promise.all(urls.map((url) => readPage(new URL(url).pathname)));
