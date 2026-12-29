@@ -3,6 +3,14 @@ import { PricingCard } from '@/components/PricingCard';
 import Image from 'next/image';
 import membershipHeroImg from '/public/img/brottningsmatta.webp'; // You'll need to add this image
 import { Calendar, Users, Dumbbell, Mail } from 'lucide-react';
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata = pageMetadata({
+  path: '/medlemskap',
+  title: 'Priser och medlemskap – Zenith Kampsport',
+  description:
+    'Priser för vuxna, ungdomar och barn. Två gratis provträningar ingår innan du bestämmer dig.',
+});
 
 const Membership = () => {
   return (

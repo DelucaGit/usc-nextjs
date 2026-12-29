@@ -91,6 +91,12 @@ npm start
 npm run lint
 ```
 
+- Tests: Build the site and check what Google reads on every page in the sitemap:
+
+```bash
+npm test
+```
+
 - Email Development: Develop and preview email templates:
 
 ```bash

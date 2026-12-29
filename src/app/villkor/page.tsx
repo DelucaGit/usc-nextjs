@@ -1,4 +1,11 @@
-"use client";
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata = pageMetadata({
+  path: '/villkor',
+  title: 'Villkor – Zenith Kampsport',
+  description:
+    'Läs villkoren för medlemskap och träning hos Zenith Kampsport.',
+});
 
 export default function VillkorPage() {
   return (

@@ -10,12 +10,10 @@ import CookieBanner from '@/components/CookieBanner';
 
 const inter = Inter({ subsets: ['latin'] });
 
+// Reservtext. Varje sida anger sin egen titel, beskrivning och adress med pageMetadata.
 export const metadata: Metadata = {
   title: 'Zenith Kampsport',
   description: 'Järvas Kampsports Klubb',
-  alternates: {
-    canonical: 'https://zenithkampsport.se',
-  },
 };
 
 export default function RootLayout({
@@ -24,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang='en'>
+    <html lang='sv'>
       <head>
         {/* Google tag (gtag.js) */}
         <script
