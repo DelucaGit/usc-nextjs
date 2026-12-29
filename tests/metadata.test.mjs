@@ -47,6 +47,10 @@ async function readPage(path) {
     title: matches(head, /<title>([^<]*)<\/title>/g),
     description: meta('name', 'description'),
     canonical: matches(head, /<link rel="canonical" href="([^"]*)"/g),
+    ogTitle: meta('property', 'og:title'),
+    ogDescription: meta('property', 'og:description'),
+    ogUrl: meta('property', 'og:url'),
+    ogImage: meta('property', 'og:image'),
   };
 }
 
@@ -98,13 +102,32 @@ test('startsidan berättar om de gratis provträningarna', async () => {
   assert.deepEqual(page.canonical, [`${SITE_URL}/`]);
 });
 
-test('ingen undersida anger en annan sida som original', async () => {
-  for (const url of await sitemapUrls()) {
-    const { pathname } = new URL(url);
-    if (pathname === '/') continue;
-    const page = await readPage(pathname);
-    for (const canonical of page.canonical) {
-      assert.equal(canonical, url, `${pathname} anger en annan sida som original`);
-    }
+test('varje sida har egen text, egen adress och en förhandsvisning', async () => {
+  const urls = await sitemapUrls();
+  const pages = await Promise.all(urls.map((url) => readPage(new URL(url).pathname)));
+
+  pages.forEach((page, i) => {
+    assert.equal(page.status, 200, page.path);
+    assert.deepEqual(page.lang, ['sv'], page.path);
+    assert.equal(page.title.length, 1, `${page.path} ska ha en titel`);
+    assert.equal(page.description.length, 1, `${page.path} ska ha en beskrivning`);
+    assert.deepEqual(page.canonical, [urls[i]], `${page.path} ska ange sig själv som original`);
+    assert.deepEqual(page.ogTitle, page.title, page.path);
+    assert.deepEqual(page.ogDescription, page.description, page.path);
+    assert.equal(page.ogUrl.length, 1, page.path);
+    assert.equal(new URL(page.ogUrl[0]).href, urls[i], page.path);
+    assert.equal(page.ogImage.length, 1, page.path);
+  });
+
+  for (const field of ['title', 'description']) {
+    const values = pages.map((page) => page[field][0]);
+    assert.equal(new Set(values).size, values.length, `två sidor har samma ${field}`);
   }
+});
+
+test('bilden för delade länkar finns', async () => {
+  const { ogImage } = await readPage('/');
+  const response = await fetch(`${baseUrl}${new URL(ogImage[0]).pathname}`);
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('content-type'), 'image/jpeg');
 });
