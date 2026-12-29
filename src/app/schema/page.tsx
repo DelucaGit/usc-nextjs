@@ -3,6 +3,14 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/com
 import { FaMapPin as LocationPinIcon, FaVideo } from 'react-icons/fa';
 import ScheduleTable from '@/components/ScheduleTable';
 import { ScheduleCards } from '@/components/ScheduleCards';
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata = pageMetadata({
+  path: '/schema',
+  title: 'Schema och träningstider – Zenith Kampsport',
+  description:
+    'Se veckans tider för boxning, brottning, BJJ och fys, med pass för barn, vuxna och kvinnor. Här står också var vi tränar.',
+});
 
 const TrainingSchedule = () => {
   return (

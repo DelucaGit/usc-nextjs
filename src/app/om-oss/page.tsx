@@ -3,6 +3,14 @@ import Image from 'next/image';
 import clubLogo from '../../../public/img/round_logo_dark_cropped.webp';
 import TimelineComponent from '@/components/TimelineComponent';
 import aboutUsImg from '../../../public/img/aboutUs.webp';
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata = pageMetadata({
+  path: '/om-oss',
+  title: 'Om oss – Zenith Kampsport',
+  description:
+    'Lär känna Zenith Kampsport i Järva: vår historia, vår filosofi och vägen från Upprustningen Sports Club till dagens klubb.',
+});
 
 const AboutUs: React.FC = () => {
   return (

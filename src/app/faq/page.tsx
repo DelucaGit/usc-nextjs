@@ -2,6 +2,14 @@ import React from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/shadcn/accordion';
 import HeroSection from '@/components/HeroSectionComponent';
 import { questionsAndAnswers } from './questionAndAnswers';
+import { pageMetadata } from '@/lib/pageMetadata';
+
+export const metadata = pageMetadata({
+  path: '/faq',
+  title: 'Vanliga frågor – Zenith Kampsport',
+  description:
+    'Får jag provträna? Vad ska jag ha med mig? Måste jag vara i form? Här får du svar inför första passet.',
+});
 
 const FAQ = () => {
   return (
