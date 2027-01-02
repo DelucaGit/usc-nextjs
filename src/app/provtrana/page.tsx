@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: '/provtrana',
   title: 'Provträna gratis – Zenith Kampsport',
   description:
-    'Vuxna provtränar gratis två gånger hos Zenith Kampsport i Järva. Det är drop-in, så kom förbi utan anmälan. Barn skrivs upp på väntelistan.',
+    'Barn och vuxna provtränar gratis två gånger i början av varje termin. Det är drop-in, utan anmälan. Senare på terminen gäller väntelista.',
 });
 
 const buttonClasses = 'w-full text-primary-foreground hover:text-primary hover:bg-slate-200 sm:w-auto';
@@ -23,18 +23,23 @@ export default function TrialSession() {
           Provträna hos oss
         </h1>
 
+        <p className='mb-8 max-w-2xl text-center text-base leading-relaxed lg:text-lg'>
+          I början av varje termin får både barn och vuxna provträna{' '}
+          <strong className='text-primary'>gratis två gånger</strong>. Vårterminen börjar i januari och
+          höstterminen i augusti.
+        </p>
+
         <div className='grid w-full gap-6 md:grid-cols-2'>
           <Card className='flex flex-col rounded-lg shadow-lg'>
             <CardHeader>
-              <CardTitle className='text-2xl font-bold text-secondary-foreground'>Vuxna</CardTitle>
+              <CardTitle className='text-2xl font-bold text-secondary-foreground'>I början av terminen</CardTitle>
             </CardHeader>
             <CardContent className='flex flex-1 flex-col gap-4 text-base leading-relaxed'>
               <p>
-                Du får provträna <strong className='text-primary'>gratis två gånger</strong>. Det är drop-in, så
-                du behöver inte anmäla dig.
+                Då är det <strong className='text-primary'>drop-in</strong>, så du behöver inte anmäla dig.
               </p>
               <ol className='list-decimal space-y-2 pl-5'>
-                <li>Välj ett pass för vuxna i schemat. Där står också vilken lokal vi tränar i.</li>
+                <li>Välj ett pass i schemat som passar din ålder. Där står också vilken lokal vi tränar i.</li>
                 <li>Ta med vattenflaska och träningskläder.</li>
                 <li>Kom förbi och säg till tränaren att du vill provträna.</li>
               </ol>
@@ -49,25 +54,31 @@ export default function TrialSession() {
 
           <Card className='flex flex-col rounded-lg shadow-lg'>
             <CardHeader>
-              <CardTitle className='text-2xl font-bold text-secondary-foreground'>Barn</CardTitle>
+              <CardTitle className='text-2xl font-bold text-secondary-foreground'>Senare under terminen</CardTitle>
             </CardHeader>
             <CardContent className='flex flex-1 flex-col gap-4 text-base leading-relaxed'>
               <p>
-                Barn behöver stå på vår <strong className='text-primary'>väntelista</strong> innan de kan börja.
-                Våra barngrupper är populära och drop-in gäller bara för vuxna.
+                Då gäller <strong className='text-primary'>väntelista</strong>, både för barn och vuxna. Du får
+                vara med och provträna i början av nästa termin.
               </p>
-              <Button asChild size='lg' className={`mt-auto self-start ${buttonClasses}`}>
-                <a href={WAITLIST_FORM_URL} target='_blank' rel='noopener noreferrer'>
-                  Skriv upp ditt barn
-                  <ArrowRightIcon className='ml-2 h-4 w-4' />
-                </a>
-              </Button>
+              <p>Barnbrottningen har ett eget formulär. Vill du börja i en annan grupp, skriv till oss.</p>
+              <div className='mt-auto flex flex-col gap-3 sm:flex-row sm:flex-wrap'>
+                <Button asChild size='lg' className={buttonClasses}>
+                  <a href={WAITLIST_FORM_URL} target='_blank' rel='noopener noreferrer'>
+                    Väntelista barnbrottning
+                    <ArrowRightIcon className='ml-2 h-4 w-4' />
+                  </a>
+                </Button>
+                <Button asChild size='lg' variant='outline' className='w-full text-secondary-foreground sm:w-auto'>
+                  <Link href='/kontakt'>Övriga grupper</Link>
+                </Button>
+              </div>
             </CardContent>
           </Card>
         </div>
 
         <p className='mt-8 text-center text-muted-foreground'>
-          Har du frågor?{' '}
+          Osäker på om provperioden pågår?{' '}
           <Link href='/kontakt' className='underline underline-offset-2 hover:text-primary'>
             Kontakta oss
           </Link>

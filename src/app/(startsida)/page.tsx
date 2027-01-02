@@ -218,8 +218,8 @@ export default function Home() {
               på väntelistan för att ha möjlighet till en plats nästa termin.
             </p>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
-              Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
-              plats. Vuxna provtränar gratis två gånger, utan anmälan.
+              I början av varje termin får både barn och vuxna provträna gratis två gånger. Kommer du senare under
+              terminen gäller väntelista till nästa termin.
             </p>
             <Button
               asChild
@@ -279,8 +279,8 @@ export default function Home() {
               <div>
                 <h1 className='text-secondary-foreground font-semibold mb-4'>Vill du provträna?</h1>
                 <h4 className='text-center font-semibold leading-relaxed w-full '>
-                  Att börja på en ny klubb kan vara ett stort steg för många. <br /> Därför får vuxna provträna
-                  gratis två gånger. Det är drop-in, så kom bara förbi!
+                  Att börja på en ny klubb kan vara ett stort steg för många. <br /> Därför får både barn och vuxna
+                  provträna gratis två gånger i början av varje termin.
                 </h4>
               </div>
               <div>

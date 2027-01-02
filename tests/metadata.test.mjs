@@ -108,6 +108,7 @@ test('startsidan och provträningssidan leder rätt', async () => {
   );
   assert.match(start, /href="\/provtrana"/);
   assert.match(trial, /href="\/schema"/);
+  assert.match(trial, /href="\/kontakt"/);
   assert.match(trial, /href="https:\/\/docs\.google\.com\/forms\//);
   assert.doesNotMatch(trial, /<form/, 'provträning är drop-in och ska inte ha något formulär');
 });

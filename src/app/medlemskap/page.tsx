@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: '/medlemskap',
   title: 'Priser och medlemskap – Zenith Kampsport',
   description:
-    'Priser för vuxna, ungdomar och barn. Vuxna provtränar gratis två gånger innan de bestämmer sig.',
+    'Priser för vuxna, ungdomar och barn. Provträna gratis två gånger i början av terminen innan du bestämmer dig.',
 });
 
 const Membership = () => {
