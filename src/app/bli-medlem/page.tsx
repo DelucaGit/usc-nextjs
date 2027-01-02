@@ -155,8 +155,8 @@ function BecomeMember() {
               <CardTitle className='text-secondary-foreground text-2xl font-bold'>Registrera dig</CardTitle>
               <CardDescription className='text-secondary-foreground space-y-3 pt-1'>
                 <span className='block'>
-                  Du behöver inte anmäla dig för provträning – kom bara förbi och testa. 
-                  Vi erbjuder <strong>2 kostnadsfria provträningar</strong>.
+                  I början av varje termin får barn och vuxna <strong>2 kostnadsfria provträningar</strong>. Det är
+                  drop-in, så kom bara förbi och testa. Senare under terminen gäller väntelista.
                 </span>
                 <span className='block'>
                   När du fyllt i formuläret får du en faktura inom en vecka till din mejladress. 
