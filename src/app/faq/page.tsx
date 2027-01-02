@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
   path: '/faq',
   title: 'Vanliga frågor – Zenith Kampsport',
   description:
-    'Får jag provträna? Vad ska jag ha med mig? Måste jag vara i form? Här får du svar inför första passet.',
+    'Får barn och ungdomar provträna? Får vuxna droppa in? Vad ska jag ha med mig? Här får du svar inför första passet.',
 });
 
 const FAQ = () => {

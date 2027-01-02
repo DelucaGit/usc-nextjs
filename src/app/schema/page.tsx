@@ -26,6 +26,9 @@ const TrainingSchedule = () => {
             <CardDescription className='mt-2 text-inherit'>
               Här är vårt nuvarande träningsschema för veckan. (OBS, tider kan variera!)
             </CardDescription>
+            <p className='mt-2 text-sm'>
+              Barn och ungdomar börjar med väntelistan. Vuxna kan droppa in utan anmälan.
+            </p>
             <p></p>
             <div className='flex gap-2'>
               <div className='flex flex-row md:items-center mt-1 md:mt-0'>

@@ -2,8 +2,14 @@ import React from 'react';
 
 export const questionsAndAnswers = [
   {
-    question: 'Får jag provträna?',
-    answer: 'Absolut, ifall det finns plats får du alltid testa två gånger - helt gratis!',
+    question: 'Får barn och ungdomar provträna?',
+    answer:
+      'Barn och ungdomar behöver först stå på väntelistan. När de får en plats sker provträningen i början av nästa termin. Då gäller två provträningar.',
+  },
+  {
+    question: 'Får vuxna provträna?',
+    answer:
+      'Ja. Vuxna kan droppa in när som helst, utan anmälan. De två första passen är gratis provträningar.',
   },
   {
     question: 'Vad ska jag ha med mig till träningen?',

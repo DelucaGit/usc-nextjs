@@ -106,7 +106,7 @@ export default function Home() {
             href='#vantelista'
             className='mx-4 inline-flex items-center rounded-full bg-black/50 px-4 py-2 text-center text-sm text-secondary-foreground backdrop-blur-sm transition-colors hover:bg-black/70 hover:text-primary md:text-base'
           >
-            Barnbrottningen är populär – skriv upp ditt barn på väntelistan
+            Barn och ungdomar börjar med väntelistan – skriv upp er här
             <ArrowRightIcon className='ml-2 h-4 w-4 shrink-0' />
           </Link>
         </div>
@@ -210,15 +210,17 @@ export default function Home() {
             className='my-4 w-full max-w-2xl scroll-mt-28 rounded-lg border border-gray-700/50 bg-card px-6 py-5 text-center shadow-lg shadow-black/25'
           >
             <h3 className='text-lg font-semibold text-white md:text-xl'>
-              Väntelista för barnbrottning
+              Väntelista för barn och ungdomar
             </h3>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
-              Våra barngrupper i brottning är så populära att de är fulla den här terminen. Skriv upp ditt barn
-              på väntelistan för att ha möjlighet till en plats nästa termin.
+              Barn och ungdomar behöver först stå på väntelistan för att börja träna. Det gäller all barn- och
+              ungdomsträning, bland annat barnboxning, brottning, brottarlekis och anpassad brottning.
             </p>
             <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
-              Boxning, BJJ/Submission Wrestling, brottning för vuxna och fys &amp; kondition har fortfarande
-              plats, så kom och provträna redan nu.
+              När ni får en plats sker provträningen i början av nästa termin. Då gäller två provträningar.
+            </p>
+            <p className='mt-2 text-sm leading-relaxed text-gray-200 md:text-base'>
+              Vuxna kan droppa in när som helst, utan anmälan. De två första passen är gratis provträningar.
             </p>
             <Button
               asChild
@@ -230,7 +232,7 @@ export default function Home() {
                 target='_blank'
                 rel='noopener noreferrer'
               >
-                Skriv upp ditt barn på väntelistan
+                Skriv upp på väntelistan
                 <ArrowRightIcon className='ml-2 h-4 w-4' />
               </a>
             </Button>
@@ -268,7 +270,7 @@ export default function Home() {
         className='py-12 flex flex-col justify-center items-center gap-8 flex-wrap md:gap-16'
       >
         <div className='flex flex-col items-center w-full gap-16'>
-          <div className='relative w-full min-h-[420px] h-[420px] md:h-[600px] lg:h-[500px]'>
+          <div className='relative w-full min-h-[520px] h-[520px] md:h-[640px] lg:h-[560px]'>
             <Image
               src={provtrana}
               alt={'provtrana, by Vladislav Bychkov'}
@@ -276,19 +278,36 @@ export default function Home() {
             />
             <div className='absolute inset-0 flex flex-col items-center justify-evenly text-center p-4'>
               <div>
-                <h1 className='text-secondary-foreground font-semibold mb-4'>Vill du provträna?</h1>
+                <h1 className='text-secondary-foreground font-semibold mb-4'>Vill du börja träna?</h1>
                 <h4 className='text-center font-semibold leading-relaxed w-full '>
-                  Att börja på en ny klubb kan vara ett stort steg för många <br /> Därför är du alltid
-                  välkommen att provträna
+                  Barn och ungdomar står först på väntelistan. Provträningen sker i början av nästa termin,
+                  och då gäller två provträningar.
+                  <br />
+                  Vuxna kan droppa in utan anmälan. De två första passen är gratis provträningar.
                 </h4>
               </div>
-              <div>
-                <Link href='/kontakt'>
+              <div className='flex flex-col items-center gap-3 sm:flex-row'>
+                <Button
+                  asChild
+                  size={'lg'}
+                  className='text-primary-foreground hover:text-primary hover:bg-slate-200'
+                >
+                  <a
+                    href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                  >
+                    Skriv upp på väntelistan
+                    <ArrowRightIcon className='ml-2 h-4 w-4' />
+                  </a>
+                </Button>
+                <Link href='/schema'>
                   <Button
                     size={'lg'}
-                    className='text-primary-foreground hover:text-primary hover:bg-slate-200'
+                    variant='outline'
+                    className='text-secondary-foreground hover:text-primary'
                   >
-                    Kontakta oss
+                    Se schemat
                     <ArrowRightIcon className='ml-2 h-4 w-4' />
                   </Button>
                 </Link>

@@ -46,7 +46,7 @@ export function PricingCard({ title, price, features, buttonClasses, accentColor
 
   return (
     <Card 
-      className='relative w-[310px] overflow-hidden h-[25rem] flex flex-col'
+      className='relative w-[310px] overflow-hidden min-h-[25rem] h-auto flex flex-col'
       style={{ backgroundColor: title.search('Sommarträning') > -1 ? '#0b6595': undefined }}
     >
       <div
@@ -62,11 +62,11 @@ export function PricingCard({ title, price, features, buttonClasses, accentColor
       <CardContent className='flex flex-col gap-4 flex-1'>
         <ul className='space-y-2'>
           {features.map((feature, index) => (
-            <li key={index} className='flex items-center gap-2'>
+            <li key={index} className='flex items-start gap-2'>
               {feature.included ? (
-                <Check className='h-4 w-4' style={{ color: accentColor }} />
+                <Check className='mt-0.5 h-4 w-4 shrink-0' style={{ color: accentColor }} />
               ) : (
-                <X className='h-4 w-4 text-muted-foreground' />
+                <X className='mt-0.5 h-4 w-4 shrink-0 text-muted-foreground' />
               )}
               <span className={feature.included ? 'text-foreground' : 'text-muted-foreground'}>
                 {feature.text}

@@ -134,10 +134,25 @@ function TrialSession() {
     <>
       <span id='shift-navbar-color'>{/* Triggering change of navbar */}</span>
       <div className='mt-32 flex min-h-screen min-w-80 w-full flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8'>
-        <div className='w-full max-w-3xl mb-8'>
-          <h1 className='text-center font-extrabold tracking-tight lg:text-5xl text-secondary-foreground'>
-            Ansökan om provträning
+        <div className='w-full max-w-3xl mb-8 space-y-4 text-center'>
+          <h1 className='font-extrabold tracking-tight lg:text-5xl text-secondary-foreground'>
+            Provträning
           </h1>
+          <p className='text-base leading-relaxed text-secondary-foreground'>
+            Barn och ungdomar behöver först stå på{' '}
+            <a
+              href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='underline hover:opacity-80'
+            >
+              väntelistan
+            </a>
+            . När de får en plats sker provträningen i början av nästa termin. Då gäller två provträningar.
+          </p>
+          <p className='text-base leading-relaxed text-secondary-foreground'>
+            Vuxna kan droppa in utan anmälan. De två första passen är gratis provträningar.
+          </p>
         </div>
 
         <Form {...form}>
@@ -145,7 +160,8 @@ function TrialSession() {
             <CardHeader className='bg-secondary text-primary-foreground rounded-t-lg p-6'>
               <CardTitle className='text-secondary-foreground text-2xl font-bold'>Registrera din provträning</CardTitle>
               <CardDescription className='text-muted-foreground'>
-                Var vänlig fyll i formuläret för att kunna provträna hos oss
+                Vuxna behöver inte fylla i formuläret för att droppa in. Barn och ungdomar anmäler sig via
+                väntelistan.
               </CardDescription>
             </CardHeader>
             <CardContent className='p-6'>

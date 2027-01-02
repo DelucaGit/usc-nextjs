@@ -26,7 +26,7 @@ export const membershipOptions = [
     price: 1250,
     accentColor: '#817bf3',
     features: [
-      { text: 'Två gratis provträningar', included: true },
+      { text: 'Två provträningar i början av terminen, efter plats från väntelistan', included: true },
       { text: 'Bindningstid, fem månader', included: true },
       { text: '100kr medlemsavgift per termin', included: true },
       { text: 'Ålder: 14-18 år', included: true },
@@ -37,7 +37,7 @@ export const membershipOptions = [
     price: 1150,
     accentColor: '#817bf3',
     features: [
-      { text: 'Två gratis provträningar', included: true },
+      { text: 'Två provträningar i början av terminen, efter plats från väntelistan', included: true },
       { text: 'Bindningstid, fem månader', included: true },
       { text: '100kr medlemsavgift per termin', included: true },
       { text: 'Ålder: 7-13 år', included: true },
@@ -91,7 +91,7 @@ export const membershipOptions = [
     price: 600,
     accentColor: '#dde24a',
     features: [
-      { text: 'Två gratis provträningar', included: true },
+      { text: 'Två provträningar i början av terminen, efter plats från väntelistan', included: true },
       { text: 'Träningsperiod juni-juli', included: true },
       { text: 'Ålder: 14-18 år', included: true },
     ],
@@ -101,7 +101,7 @@ export const membershipOptions = [
     price: 500,
     accentColor: '#dde24a',
     features: [
-      { text: 'Två gratis provträningar', included: true },
+      { text: 'Två provträningar i början av terminen, efter plats från väntelistan', included: true },
       { text: 'Träningsperiod juni-juli', included: true },
       { text: 'Ålder: 7-13 år', included: true },
     ],

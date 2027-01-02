@@ -33,7 +33,15 @@ export default function VillkorPage() {
               </section>
 
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">2. Träningsregler</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">2. Provträning</h2>
+                <p>
+                  - Barn och ungdomar behöver först stå på väntelistan. När de får en plats sker provträningen i början av nästa termin. Då gäller två provträningar. <br />
+                  - Vuxna kan droppa in utan anmälan. De två första passen är gratis provträningar.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">3. Träningsregler</h2>
                 <p>
                   - Visa respekt för tränare, medlemmar och anläggningen. <br />
                   - Skyddsutrustning är obligatorisk vid kontaktträning. <br />
@@ -42,7 +50,7 @@ export default function VillkorPage() {
               </section>
 
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">3. Betalning & Återbetalning</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">4. Betalning & Återbetalning</h2>
                 <p>
                   - Avgifter ska betalas enligt våra betalningsvillkor. <br />
                   - Ingen återbetalning ges efter påbörjad träningsperiod, utom vid särskilda omständigheter.
@@ -50,7 +58,7 @@ export default function VillkorPage() {
               </section>
 
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">4. Tävlingar & Evenemang</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">5. Tävlingar & Evenemang</h2>
                 <p>
                   - Tävlingsdeltagare måste följa tävlingsregler och tränarens instruktioner. <br />
                   - Klubben kan i vissa fall stödja tävlingsavgifter.
@@ -58,7 +66,7 @@ export default function VillkorPage() {
               </section>
 
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">5. Säkerhet & Ansvar</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">6. Säkerhet & Ansvar</h2>
                 <p>
                   - Klubben ansvarar inte för förlorade eller stulna föremål. <br />
                   - Varje medlem ska ha en egen olycksfallsförsäkring.
@@ -66,7 +74,7 @@ export default function VillkorPage() {
               </section>
 
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">6. Ändringar av Villkor</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">7. Ändringar av Villkor</h2>
                 <p>
                   - Klubben kan uppdatera villkoren vid behov. <br />
                   - Uppdateringar meddelas via hemsidan och e-post.
@@ -75,7 +83,7 @@ export default function VillkorPage() {
 
               {/* Integritetspolicy */}
               <section>
-                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">7. Integritetspolicy</h2>
+                <h2 className="text-lg font-semibold text-secondary-foreground uppercase">8. Integritetspolicy</h2>
                 <p>
                   - Vi samlar endast in nödvändig information för att hantera medlemskap och kommunikation. <br />
                   - Personuppgifter lagras säkert och delas inte med tredje part utan samtycke. <br />

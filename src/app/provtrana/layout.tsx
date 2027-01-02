@@ -2,9 +2,9 @@ import { pageMetadata } from '@/lib/pageMetadata';
 
 export const metadata = pageMetadata({
   path: '/provtrana',
-  title: 'Provträna gratis – Zenith Kampsport',
+  title: 'Provträning – Zenith Kampsport',
   description:
-    'Testa boxning, brottning eller BJJ två gånger gratis i mån av plats. Du behöver inte vara i form för att börja.',
+    'Barn och ungdomar provtränar två gånger i början av nästa termin, efter plats från väntelistan. Vuxna kan droppa in utan anmälan. De två första passen är gratis provträningar.',
 });
 
 export default function ProvtranaLayout({ children }: { children: React.ReactNode }) {
