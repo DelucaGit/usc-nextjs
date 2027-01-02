@@ -92,13 +92,14 @@ test('sajtkartan använder bara adressen med www', async () => {
   }
 });
 
-test('startsidan berättar om de gratis provträningarna', async () => {
+test('startsidan berättar om väntelista för barn och drop-in för vuxna', async () => {
   const page = await readPage('/');
   assert.equal(page.status, 200);
   assert.deepEqual(page.lang, ['sv']);
   assert.deepEqual(page.title, ['Zenith Kampsport – kampsportsklubb i Järva']);
   assert.equal(page.description.length, 1);
-  assert.match(page.description[0], /gratis två gånger/);
+  assert.match(page.description[0], /väntelista/);
+  assert.match(page.description[0], /droppa in/);
   assert.deepEqual(page.canonical, [`${SITE_URL}/`]);
 });
 

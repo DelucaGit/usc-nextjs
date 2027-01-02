@@ -155,8 +155,19 @@ function BecomeMember() {
               <CardTitle className='text-secondary-foreground text-2xl font-bold'>Registrera dig</CardTitle>
               <CardDescription className='text-secondary-foreground space-y-3 pt-1'>
                 <span className='block'>
-                  Du behöver inte anmäla dig för provträning – kom bara förbi och testa. 
-                  Vi erbjuder <strong>2 kostnadsfria provträningar</strong>.
+                  Barn och ungdomar behöver först stå på{' '}
+                  <a
+                    href='https://docs.google.com/forms/d/e/1FAIpQLSc_EvIQG3qGegatsWhPYlKzIwwjxF_gMNob6CgporVfjV2euQ/viewform'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='underline hover:opacity-80'
+                  >
+                    väntelistan
+                  </a>
+                  . När de får en plats sker provträningen i början av nästa termin. Då gäller två provträningar.
+                </span>
+                <span className='block'>
+                  Vuxna kan droppa in utan anmälan. De två första passen är gratis provträningar.
                 </span>
                 <span className='block'>
                   När du fyllt i formuläret får du en faktura inom en vecka till din mejladress. 

@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   path: '/medlemskap',
   title: 'Priser och medlemskap – Zenith Kampsport',
   description:
-    'Priser för vuxna, ungdomar och barn. Två gratis provträningar ingår innan du bestämmer dig.',
+    'Priser för vuxna, ungdomar och barn. Vuxna får två gratis provträningar. Barn och ungdomar provtränar efter plats från väntelistan.',
 });
 
 const Membership = () => {
@@ -72,8 +72,8 @@ const Membership = () => {
                   Platser
                 </span>
                 <br />
-                På grund av det begränsade antalet tillgängliga platser för medlemmar rekommenderar vi starkt
-                att du säkrar din plats redan idag genom att registrera dig.
+                Barn och ungdomar börjar med väntelistan och får en plats i början av nästa termin. Vuxna kan
+                registrera sig när de vill börja träna hos oss.
               </p>
 
               <p className='text-lg font-light'>
